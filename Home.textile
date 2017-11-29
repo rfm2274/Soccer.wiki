@@ -4,7 +4,8 @@
 Things to do: 
 
 -get last game data for each team and each match 
--use random forest ML for probabilities 
+   -Team name id dictionary, match id dictionary connected to result
+-use random forest ML for probabilities
 -test on data  -Use other ML on data 
 -Add players data and run ML again 
 -add text mining of articles for a select league and time 
