@@ -1,0 +1,3 @@
+- Twitter API only allows access to tweets ~7 days in the past
+- Need to find tweets with predictions
+- Way of tokenizing these tweets based on whether they're positive predictions or negative predictions
