@@ -3,8 +3,12 @@
 
 Things to do: 
 
+- Date/Two team names/Betting Odds
+- From 5/17/16 onward
+- Web Scrape the download link for dynamic updates
+- Match team ids and/or create team ids
+- Update function for EPL
+- Bet/Not Bet
 
- 
--add text mining of articles for a select league and time 
-retest the data 
--try to see how would do in current season-by pulling the data?
+Side Note:
+- 
