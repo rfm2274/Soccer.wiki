@@ -1,14 +1,10 @@
 `Welcome to the Soccer wiki!
 
 
-Things to do: 
-
-- Date/Two team names/Betting Odds
-- From 5/17/16 onward
-- Web Scrape the download link for dynamic updates
-- Match team ids and/or create team ids
-- Update function for EPL
-- Bet/Not Bet
-
-Side Note:
-- 
+Presentation
+- Thesis Statement
+--- Details about the dataset that we found and what sorts of opportunities we could have by analyzing it
+--- What is valuable about this dataset?
+--- Could we create a predictive model that could beat the bookies?
+- First Step
+--- Basic Visualization: 
